@@ -79,13 +79,3 @@ docs/
 | 24h cooldown only counts `initiated`/`completed` withdrawals | Resolves the direct tension with Question 2 — a failed withdrawal shouldn't burn the user's daily slot |
 | `Decimal` + `NUMERIC(12,2)` everywhere, never `float` | Money must never suffer floating-point rounding drift |
 
-## Next Steps to Submit
-
-1. `git init && git add . && git commit -m "Initial implementation"`
-2. Create a **public** GitHub repo and push:
-   ```bash
-   git remote add origin https://github.com/<your-username>/payout-system.git
-   git branch -M main
-   git push -u origin main
-   ```
-3. Submit the repo URL as instructed in the assignment.
